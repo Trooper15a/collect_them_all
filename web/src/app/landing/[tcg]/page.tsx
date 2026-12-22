@@ -64,11 +64,11 @@ export default async function TcgLandingPage(props: { params: Promise<{ tcg: str
     <div className="min-h-screen flex flex-col -mx-4 -mt-[max(env(safe-area-inset-top),12px)]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      <header className="h-16 px-6 flex items-center justify-between border-b border-line">
-        <Link href="/landing" className="text-lg font-extrabold tracking-tight">
-          RipnPull
+      <header className="h-16 px-3 sm:px-6 flex items-center justify-between border-b border-line">
+        <Link href="/landing" className="app-wordmark">
+          <span className="brand-card-mark" aria-hidden />RipnPull
         </Link>
-        <nav className="flex items-center gap-5 text-sm">
+        <nav className="flex items-center gap-3 sm:gap-5 text-sm">
           <Link href="/landing" className="text-muted font-medium hover:text-fg transition-colors">
             All TCGs
           </Link>

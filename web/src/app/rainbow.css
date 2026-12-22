@@ -1,7 +1,7 @@
 /* Rainbow original: keep the foil-inspired actions, give collection data calm space. */
 .app-header { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 4px 24px; }
-.app-wordmark { display:inline-flex; align-items:center; gap:8px; font-size:21px; line-height:1; font-weight:600; letter-spacing:-.6px; color:var(--fg); }
-.brand-card-mark { display:block; width:15px; height:22px; border-radius:4px; background:var(--rainbow); transform:rotate(-8deg); }
+.app-wordmark { display:inline-flex; align-items:center; gap:7px; font-size:21px; line-height:1; font-weight:900; letter-spacing:-.6px; color:var(--fg); }
+.brand-card-mark { display:block; flex:none; width:30px; height:28px; background:url("/icons/card-fan.svg") center / contain no-repeat; }
 .game-picker-trigger { display:flex; align-items:center; justify-content:space-between; gap:8px; min-height:36px; max-width:48%; padding:8px 10px; border:1px solid var(--line); border-radius:10px; background:var(--bg-elev); color:var(--muted); font-size:12px; line-height:18px; }
 .app-tabbar { position:fixed; bottom:0; inset-inline:0; z-index:40; background:var(--bg-elev); border-top:1px solid var(--line); padding:0 12px max(env(safe-area-inset-bottom),12px); }
 .app-tabbar-inner { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:4px; max-width:736px; min-height:64px; padding:8px 0; margin-inline:auto; }

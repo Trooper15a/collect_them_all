@@ -1,6 +1,6 @@
 /* Cache public assets only. Private responses and mutations stay network-only. */
 const VERSION = "v3";
-const STATIC = `rnp-static-${VERSION}`;
+const STATIC = `rnp-static-${VERSION}-fan`;
 const MODEL = `rnp-model-${VERSION}`;
 const IMAGES = `rnp-images-${VERSION}`;
 

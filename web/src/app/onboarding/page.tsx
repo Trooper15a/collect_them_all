@@ -80,7 +80,8 @@ export default function OnboardingPage() {
     <div className="min-h-[calc(100dvh-2rem)] py-4 sm:py-8">
       <div className="mx-auto max-w-xl">
         <header className="mb-8 flex items-center justify-between">
-          <Link href="/landing" className="text-lg font-black tracking-tight">RipnPull</Link>
+          <Link href="/landing" className="app-wordmark">
+          <span className="brand-card-mark" aria-hidden />RipnPull</Link>
           {state.step !== "success" && (
             <button type="button" onClick={() => void skip()} disabled={busy} className="rounded-lg px-3 py-2 text-sm text-muted hover:text-fg disabled:opacity-50">
               {busy ? "Saving…" : "Skip for now"}
